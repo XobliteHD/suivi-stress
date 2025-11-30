@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Tableau de bord - Administrateur</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin-body">
+
+  <header class="admin-header">
+    <div>
+      <h1 class="admin-app-title">Suivi du Stress</h1>
+      <span class="admin-role">Espace administrateur</span>
+    </div>
+
+    <nav class="admin-nav">
+      <a href="dashboard.html" class="admin-nav-link active">Tableau de bord</a>
+      <a href="users.html" class="admin-nav-link">Utilisateurs</a>
+      <a href="events.html" class="admin-nav-link">Événements</a>
+      <a href="forum.html" class="admin-nav-link">Forum</a>
+      <a href="alerts.html" class="admin-nav-link">Alertes</a>
+    </nav>
+  </header>
+
+  <main class="admin-main">
+    <section class="admin-section">
+      <h2 class="section-title">Vue d’ensemble</h2>
+
+      <div class="admin-stats-grid">
+        <article class="admin-stat-card">
+          <p class="stat-label">Nombre d'étudiants</p>
+          <p class="stat-value" id="statStudents">120</p>
+        </article>
+
+        <article class="admin-stat-card">
+          <p class="stat-label">Nombre d'enseignants</p>
+          <p class="stat-value" id="statTeachers">15</p>
+        </article>
+
+        <article class="admin-stat-card">
+          <p class="stat-label">Niveau de stress moyen</p>
+          <p class="stat-value" id="statAvgStress">6.2 / 10</p>
+        </article>
+
+        <article class="admin-stat-card stat-critical">
+          <p class="stat-label">Cas à risque élevé</p>
+          <p class="stat-value" id="statCritical">5</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="admin-section">
+      <h2 class="section-title">Statistiques globales</h2>
+
+      <div class="admin-charts-grid">
+        <article class="chart-card">
+          <h3 class="chart-title">Stress moyen par jour</h3>
+          <canvas id="adminStressChart"></canvas>
+        </article>
+
+        <article class="chart-card">
+          <h3 class="chart-title">Répartition des niveaux de stress</h3>
+          <canvas id="adminDistributionChart"></canvas>
+        </article>
+      </div>
+    </section>
+
+    <section class="admin-section">
+      <h2 class="section-title">Suivi des étudiants</h2>
+      <p style="margin-bottom:0.8rem; font-size:0.9rem;">
+        L'administrateur peut consulter la liste des étudiants avec leur dernier niveau de stress
+        et rechercher un étudiant en particulier pour afficher le détail (simulation).
+      </p>
+
+      <form id="adminStudentSearchForm" class="auth-form admin-student-search-form">
+        <div class="form-group">
+          <label for="adminStudentId">Identifiant de l'étudiant</label>
+          <input type="text" id="adminStudentId" name="adminStudentId" placeholder="ex : 000000">
+        </div>
+        <button type="submit" class="btn-primary">Rechercher</button>
+      </form>
+      <p id="adminStudentSearchError" class="error-message" style="display:none;">
+        Étudiant introuvable (simulation).
+      </p>
+
+      <div id="adminStudentDetail" class="admin-student-detail" style="display:none;">
+        <div class="admin-student-info">
+          <p><strong>Nom complet :</strong> <span id="adminStFullName">Étudiant Exemple</span></p>
+          <p><strong>Identifiant :</strong> <span id="adminStIdentifier">000000</span></p>
+          <p><strong>Dernier niveau de stress :</strong> <span id="adminStLastStress">7 / 10</span></p>
+        </div>
+
+        <article class="chart-card">
+          <h3 class="chart-title">Évolution du niveau de stress (7 derniers jours)</h3>
+          <canvas id="adminStudentStressChart"></canvas>
+        </article>
+      </div>
+
+      <div class="admin-users-table-wrapper" style="margin-top:1rem;">
+        <table class="admin-users-table">
+          <thead>
+            <tr>
+              <th>Nom complet</th>
+              <th>Identifiant</th>
+              <th>Dernier niveau de stress</th>
+              <th>Stress moyen</th>
+            </tr>
+          </thead>
+          <tbody id="adminStudentsTableBody">
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="admin-section">
+      <h2 class="section-title">Dernières alertes critiques</h2>
+      <p style="margin-bottom:0.7rem; font-size:0.9rem;">
+        Cette section liste les étudiants identifiés comme étant en situation de stress très élevé
+        sur une période récente (simulation).
+      </p>
+
+      <div class="admin-alerts-list" id="adminAlertsList">
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="../assets/js/admin.js"></script>
+  <script src="../assets/js/auth-guard.js"></script>
+</body>
+</html>

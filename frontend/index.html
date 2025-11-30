@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Suivi du Stress - Connexion</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+</head>
+<body class="auth-body">
+
+  <div class="auth-container">
+    <div class="auth-card">
+      <h1 class="app-title">Suivi du Stress</h1>
+      <p class="app-subtitle">Plateforme de suivi du stress des étudiants</p>
+
+      <form id="loginForm" class="auth-form">
+        <div class="form-group">
+          <label for="identifier">Identifiant</label>
+          <input type="text" id="identifier" name="identifier" required placeholder="0000000">
+        </div>
+
+        <div class="form-group">
+          <label for="password">Mot de passe</label>
+          <input type="password" id="password" name="password" required placeholder="Votre mot de passe">
+        </div>
+
+        <button type="submit" class="btn-primary">Se connecter</button>
+
+        <p id="loginError" class="error-message" style="display:none;">
+          Identifiants invalides. Veuillez réessayer.
+        </p>
+      </form>
+
+      <p class="auth-footer-text">
+        Accès réservé aux étudiants, enseignants et administrateurs.
+      </p>
+    </div>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

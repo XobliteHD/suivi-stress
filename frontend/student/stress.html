@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Saisir mon stress - Étudiant</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body class="student-body">
+
+    <header class="student-header">
+    <div>
+        <h1 class="student-app-title">Suivi du Stress</h1>
+        <span class="student-role">Espace étudiant</span>
+    </div>
+
+    <nav class="student-nav">
+        <a href="dashboard.html" class="nav-link">Accueil</a>
+        <a href="stress.html" class="nav-link active">Saisir mon stress</a>
+        <a href="stats.html" class="nav-link">Mes statistiques</a>
+        <a href="exercises.html" class="nav-link">Exercices</a>
+        <a href="forum.html" class="nav-link">Forum</a>
+        <a href="profile.html" class="nav-link nav-profile">Profil</a>
+    </nav>
+    </header>
+
+
+  <main class="student-main">
+    <section class="student-section">
+      <h2 class="section-title">Saisir mon niveau de stress</h2>
+      <p style="margin-bottom: 1rem; font-size:0.9rem;">
+        Merci de répondre avec sincérité. Ces informations sont utilisées pour suivre votre état
+        et vous proposer des actions adaptées.
+      </p>
+
+      <form id="stressForm" class="auth-form">
+        <div class="form-group">
+          <label for="stressLevel">Niveau de stress (1 = très faible, 10 = très élevé)</label>
+          <input type="number" id="stressLevel" name="stressLevel" min="1" max="10" required placeholder="ex : 6">
+        </div>
+
+        <div class="form-group">
+          <label for="mood">État émotionnel principal</label>
+          <select id="mood" name="mood" required>
+            <option value="">Choisissez une option</option>
+            <option value="calme">Calme</option>
+            <option value="fatigue">Fatigué(e)</option>
+            <option value="anxieux">Anxieux / stressé</option>
+            <option value="triste">Triste</option>
+            <option value="irrite">Irrité / en colère</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="comment">Commentaires (facultatif)</label>
+          <textarea id="comment" name="comment" rows="4" placeholder="Expliquez brièvement la cause de votre stress..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">Enregistrer mon stress</button>
+
+        <p id="stressSuccess" class="success-message" style="display:none;">
+          Votre niveau de stress a été enregistré (simulation).
+        </p>
+        <p id="stressError" class="error-message" style="display:none;"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="../assets/js/student.js"></script>
+  <script src="../assets/js/auth-guard.js"></script>
+</body>
+</html>

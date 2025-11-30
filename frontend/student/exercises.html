@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercices - Étudiant</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body class="student-body">
+
+  <header class="student-header">
+    <div>
+      <h1 class="student-app-title">Suivi du Stress</h1>
+      <span class="student-role">Espace étudiant</span>
+    </div>
+
+    <nav class="student-nav">
+      <a href="dashboard.html" class="nav-link">Accueil</a>
+      <a href="stress.html" class="nav-link">Saisir mon stress</a>
+      <a href="stats.html" class="nav-link">Mes statistiques</a>
+      <a href="exercises.html" class="nav-link active">Exercices</a>
+      <a href="forum.html" class="nav-link">Forum</a>
+      <a href="profile.html" class="nav-link">Profil</a>
+    </nav>
+  </header>
+
+  <main class="student-main">
+    <section class="student-section">
+      <h2 class="section-title">Exercices de gestion du stress</h2>
+      <p style="margin-bottom: 1rem; font-size:0.9rem;">
+        Ces exercices sont proposés à titre indicatif. Plus tard, ils pourront être personnalisés
+        en fonction de votre niveau de stress et de votre historique.
+      </p>
+
+      <div class="exercise-grid">
+        <article class="exercise-card">
+          <h3 class="exercise-title">Quand le stress est faible</h3>
+          <ul class="exercise-list">
+            <li>Prendre 5 minutes pour respirer profondément et se recentrer.</li>
+            <li>Organiser rapidement sa journée dans un petit planning.</li>
+            <li>Noter trois choses positives qui se sont produites aujourd’hui.</li>
+          </ul>
+        </article>
+
+        <article class="exercise-card">
+          <h3 class="exercise-title">Stress modéré</h3>
+          <ul class="exercise-list">
+            <li>Faire une pause de 10 minutes loin des écrans.</li>
+            <li>Pratiquer une courte relaxation musculaire (tension / relâchement).</li>
+            <li>Identifier la principale source de stress et noter une action concrète à réaliser.</li>
+          </ul>
+        </article>
+
+        <article class="exercise-card">
+          <h3 class="exercise-title">Stress élevé</h3>
+          <ul class="exercise-list">
+            <li>Faire 3 à 5 minutes de respiration lente (inspiration par le nez, expiration longue).</li>
+            <li>Contacter une personne de confiance (ami, famille, enseignant, administration).</li>
+            <li>Si le malaise persiste, se rapprocher du service de soutien psychologique de l’établissement.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+  
+  <script src="../assets/js/auth-guard.js"></script>
+</body>
+</html>

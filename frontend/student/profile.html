@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mon profil - Étudiant</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body class="student-body">
+
+  <header class="student-header">
+    <div>
+      <h1 class="student-app-title">Suivi du Stress</h1>
+      <span class="student-role">Espace étudiant</span>
+    </div>
+
+    <nav class="student-nav">
+      <a href="dashboard.html" class="nav-link">Accueil</a>
+      <a href="stress.html" class="nav-link">Saisir mon stress</a>
+      <a href="stats.html" class="nav-link">Mes statistiques</a>
+      <a href="exercises.html" class="nav-link">Exercices</a>
+      <a href="forum.html" class="nav-link">Forum</a>
+      <a href="profile.html" class="nav-link nav-profile active">Profil</a>
+    </nav>
+  </header>
+
+  <main class="student-main">
+    <section class="student-section" id="profileSummary">
+      <h2 class="section-title">Mon profil</h2>
+
+      <div class="profile-summary">
+        <div class="profile-avatar">
+          <div class="avatar-circle" id="profileInitials">E</div>
+        </div>
+
+        <div class="profile-info">
+          <p><strong>Nom complet :</strong> <span id="profileFullName">Étudiant Exemple</span></p>
+          <p><strong>Nom d'utilisateur :</strong> <span id="profileUsername">etu123</span></p>
+          <p><strong>Identifiant :</strong> <span id="profileIdentifier">000000</span></p>
+          <p><strong>Adresse email :</strong> <span id="profileEmail">etudiant@univ.tn</span></p>
+        </div>
+      </div>
+
+      <div class="profile-actions">
+        <button type="button" class="btn-primary" id="btnEditProfile">
+          Modifier mon profil
+        </button>
+        <button type="button" class="btn-secondary" id="btnLogout">
+          Se déconnecter
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/js/student-profile.js"></script>
+  <script src="../assets/js/auth-guard.js"></script>
+</body>
+</html>

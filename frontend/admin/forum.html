@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Forum - Administrateur</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin-body">
+
+  <header class="admin-header">
+    <div>
+      <h1 class="admin-app-title">Suivi du Stress</h1>
+      <span class="admin-role">Espace administrateur</span>
+    </div>
+
+    <nav class="admin-nav">
+      <a href="dashboard.html" class="admin-nav-link">Tableau de bord</a>
+      <a href="users.html" class="admin-nav-link">Utilisateurs</a>
+      <a href="events.html" class="admin-nav-link">Événements</a>
+      <a href="forum.html" class="admin-nav-link active">Forum</a>
+      <a href="alerts.html" class="admin-nav-link">Alertes</a>
+    </nav>
+  </header>
+
+  <main class="admin-main">
+    <section class="admin-section">
+      <h2 class="section-title">Modération du forum</h2>
+      <p style="margin-bottom:1rem; font-size:0.9rem;">
+        L'administrateur peut consulter l'ensemble des messages du forum et supprimer ceux qui
+        ne respectent pas les règles (simulation).
+      </p>
+
+      <form id="adminForumForm" class="auth-form forum-form">
+        <div class="form-group">
+          <label for="adminForumMessage">Nouveau message (administrateur)</label>
+          <textarea id="adminForumMessage" name="adminForumMessage" rows="3"
+            placeholder="Publiez une information officielle ou un message à destination des étudiants..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Publier</button>
+        <p id="adminForumInfo" class="success-message" style="display:none;">
+          Message ajouté (simulation, non enregistré en base).
+        </p>
+      </form>
+
+      <div class="admin-forum-list" id="adminForumList">
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/js/admin-forum.js"></script>
+  <script src="../assets/js/auth-guard.js"></script>
+</body>
+</html>

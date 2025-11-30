@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Tableau de bord - Enseignant</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/teacher.css">
+</head>
+<body class="teacher-body">
+
+  <header class="teacher-header">
+    <div>
+      <h1 class="teacher-app-title">Suivi du Stress</h1>
+      <span class="teacher-role">Espace enseignant</span>
+    </div>
+
+    <nav class="teacher-nav">
+      <a href="dashboard.html" class="teacher-nav-link active">Accueil</a>
+      <a href="forum.html" class="teacher-nav-link">Forum</a>
+    </nav>
+  </header>
+
+  <main class="teacher-main">
+    <section class="teacher-section">
+      <h2 class="section-title">Rechercher un étudiant</h2>
+      <p style="margin-bottom:1rem; font-size:0.9rem;">
+        Saisissez l'identifiant de l'étudiant pour consulter l'évolution de son niveau de stress
+        et préparer, si nécessaire, un rapport à destination de l'administration.
+      </p>
+
+      <form id="searchForm" class="auth-form teacher-search-form">
+        <div class="form-group">
+          <label for="studentId">Identifiant de l'étudiant</label>
+          <input type="text" id="studentId" name="studentId" placeholder="ex : 000000">
+        </div>
+        <button type="submit" class="btn-primary">Rechercher</button>
+      </form>
+
+      <p id="searchError" class="error-message" style="display:none;">
+        Étudiant introuvable (simulation).
+      </p>
+    </section>
+
+    <section class="teacher-section" id="studentResult" style="display:none;">
+      <h2 class="section-title">Suivi de l'étudiant</h2>
+
+      <div class="teacher-student-info">
+        <p><strong>Nom complet :</strong> <span id="stFullName">Étudiant Exemple</span></p>
+        <p><strong>Identifiant :</strong> <span id="stIdentifier">000000</span></p>
+        <p><strong>Dernier niveau de stress déclaré :</strong> <span id="stLastStress">7 / 10</span></p>
+      </div>
+
+      <article class="chart-card">
+        <h3 class="chart-title">Évolution du niveau de stress (7 derniers jours)</h3>
+        <canvas id="teacherStressChart"></canvas>
+      </article>
+
+      <article class="teacher-report">
+        <h3 class="chart-title">Remarque / rapport à l'administration</h3>
+        <form id="reportForm" class="auth-form">
+          <div class="form-group">
+            <label for="reportText">Message</label>
+            <textarea id="reportText" name="reportText" rows="4"
+              placeholder="Décrivez la situation de l'étudiant et, si besoin, formulez une demande de prise en charge..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Envoyer le rapport (simulation)</button>
+          <p id="reportInfo" class="success-message" style="display:none;">
+            Rapport simulé comme envoyé à l'administration.
+          </p>
+        </form>
+      </article>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="../assets/js/teacher.js"></script>
+  <script src="../assets/js/auth-guard.js"></script>
+</body>
+</html>

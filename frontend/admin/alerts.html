@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Alertes - Administrateur</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin-body">
+
+  <header class="admin-header">
+    <div>
+      <h1 class="admin-app-title">Suivi du Stress</h1>
+      <span class="admin-role">Espace administrateur</span>
+    </div>
+
+    <nav class="admin-nav">
+      <a href="dashboard.html" class="admin-nav-link">Tableau de bord</a>
+      <a href="users.html" class="admin-nav-link">Utilisateurs</a>
+      <a href="events.html" class="admin-nav-link">Événements</a>
+      <a href="forum.html" class="admin-nav-link">Forum</a>
+      <a href="alerts.html" class="admin-nav-link active">Alertes</a>
+    </nav>
+  </header>
+
+  <main class="admin-main">
+    <section class="admin-section">
+      <h2 class="section-title">Gestion des alertes critiques</h2>
+      <p style="margin-bottom:0.8rem; font-size:0.9rem;">
+        Cette page regroupe les étudiants identifiés comme étant en situation de stress très élevé.
+        L'administrateur peut suivre l'état de traitement de chaque alerte (simulation).
+      </p>
+
+      <div class="admin-alerts-list" id="alertsList">
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/js/admin-alerts.js"></script>
+  <script src="../assets/js/auth-guard.js"></script>
+</body>
+</html>

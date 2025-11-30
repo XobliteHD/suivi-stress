@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Événements - Administrateur</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin-body">
+
+  <header class="admin-header">
+    <div>
+      <h1 class="admin-app-title">Suivi du Stress</h1>
+      <span class="admin-role">Espace administrateur</span>
+    </div>
+
+    <nav class="admin-nav">
+      <a href="dashboard.html" class="admin-nav-link">Tableau de bord</a>
+      <a href="users.html" class="admin-nav-link">Utilisateurs</a>
+      <a href="events.html" class="admin-nav-link active">Événements</a>
+      <a href="forum.html" class="admin-nav-link">Forum</a>
+      <a href="alerts.html" class="admin-nav-link">Alertes</a>
+    </nav>
+  </header>
+
+  <main class="admin-main">
+    <section class="admin-section">
+      <h2 class="section-title">Créer un événement</h2>
+      <p style="margin-bottom:1rem; font-size:0.9rem;">
+        Les événements créés ici seront visibles dans l’espace étudiant (page d’accueil). Pour l’instant,
+        la gestion est simulée côté interface.
+      </p>
+
+      <form id="eventForm" class="auth-form admin-event-form">
+        <div class="form-group">
+          <label for="eventTitle">Titre de l'événement</label>
+          <input type="text" id="eventTitle" name="eventTitle" required placeholder="ex : Atelier de gestion du stress">
+        </div>
+
+        <div class="form-group">
+          <label for="eventDate">Date</label>
+          <input type="date" id="eventDate" name="eventDate" required>
+        </div>
+
+        <div class="form-group">
+          <label for="eventLocation">Lieu (facultatif)</label>
+          <input type="text" id="eventLocation" name="eventLocation" placeholder="ex : Salle B12">
+        </div>
+
+        <div class="form-group">
+          <label for="eventDescription">Description</label>
+          <textarea id="eventDescription" name="eventDescription" rows="3"
+            placeholder="Décrivez brièvement le contenu et l’objectif de l’événement."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">Ajouter l'événement (simulation)</button>
+
+        <p id="eventFormInfo" class="success-message" style="display:none;">
+          Événement ajouté à la liste (simulation, non enregistré en base).
+        </p>
+      </form>
+    </section>
+
+    <section class="admin-section">
+      <h2 class="section-title">Liste des événements (simulation)</h2>
+
+      <div class="admin-users-table-wrapper">
+        <table class="admin-users-table">
+          <thead>
+            <tr>
+              <th>Titre</th>
+              <th>Date</th>
+              <th>Lieu</th>
+              <th>Statut</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="eventsTableBody">
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/js/admin-events.js"></script>
+  <script src="../assets/js/auth-guard.js"></script>
+</body>
+</html>

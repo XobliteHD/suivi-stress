@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Forum - Enseignant</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/teacher.css">
+</head>
+<body class="teacher-body">
+
+  <header class="teacher-header">
+    <div>
+      <h1 class="teacher-app-title">Suivi du Stress</h1>
+      <span class="teacher-role">Espace enseignant</span>
+    </div>
+
+    <nav class="teacher-nav">
+      <a href="dashboard.html" class="teacher-nav-link">Accueil</a>
+      <a href="forum.html" class="teacher-nav-link active">Forum</a>
+    </nav>
+  </header>
+
+  <main class="teacher-main">
+    <section class="teacher-section">
+      <h2 class="section-title">Forum des étudiants et enseignants</h2>
+      <p style="margin-bottom:1rem; font-size:0.9rem;">
+        Les enseignants peuvent consulter les messages publiés par les étudiants et intervenir
+        pour apporter des conseils ou des réponses.
+      </p>
+
+      <form id="forumForm" class="auth-form forum-form">
+        <div class="form-group">
+          <label for="forumMessage">Nouveau message</label>
+          <textarea id="forumMessage" name="forumMessage" rows="3"
+            placeholder="Partagez un conseil, une information ou une réponse à une question..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Publier</button>
+        <p id="forumInfo" class="success-message" style="display:none;">
+          Message ajouté (simulation, non enregistré en base).
+        </p>
+      </form>
+
+      <div class="forum-list" id="forumList">
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/js/teacher-forum.js"></script>
+  <script src="../assets/js/auth-guard.js"></script>
+</body>
+</html>

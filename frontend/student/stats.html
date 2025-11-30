@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mes statistiques - Étudiant</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body class="student-body">
+
+  <header class="student-header">
+    <div>
+      <h1 class="student-app-title">Suivi du Stress</h1>
+      <span class="student-role">Espace étudiant</span>
+    </div>
+
+    <nav class="student-nav">
+      <a href="dashboard.html" class="nav-link">Accueil</a>
+      <a href="stress.html" class="nav-link">Saisir mon stress</a>
+      <a href="stats.html" class="nav-link active">Mes statistiques</a>
+      <a href="exercises.html" class="nav-link">Exercices</a>
+      <a href="forum.html" class="nav-link">Forum</a>
+      <a href="profile.html" class="nav-link">Profil</a>
+    </nav>
+  </header>
+
+  <main class="student-main">
+    <section class="student-section">
+      <h2 class="section-title">Mes statistiques de stress</h2>
+      <p style="margin-bottom: 1rem; font-size:0.9rem;">
+        Les graphiques ci-dessous illustrent l’évolution de votre niveau de stress
+        et la répartition de vos états émotionnels. Pour l’instant, les données sont simulées.
+      </p>
+
+      <div class="charts-grid">
+        <article class="chart-card">
+          <h3 class="chart-title">Évolution du niveau de stress (7 derniers jours)</h3>
+          <canvas id="stressChart"></canvas>
+        </article>
+
+        <article class="chart-card">
+          <h3 class="chart-title">Répartition des états émotionnels</h3>
+          <canvas id="moodChart"></canvas>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="../assets/js/student.js"></script>
+</body>
+</html>

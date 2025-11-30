@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Modifier mon profil - Étudiant</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body class="student-body">
+
+  <header class="student-header">
+    <div>
+      <h1 class="student-app-title">Suivi du Stress</h1>
+      <span class="student-role">Espace étudiant</span>
+    </div>
+
+    <nav class="student-nav">
+      <a href="dashboard.html" class="nav-link">Accueil</a>
+      <a href="stress.html" class="nav-link">Saisir mon stress</a>
+      <a href="stats.html" class="nav-link">Mes statistiques</a>
+      <a href="exercises.html" class="nav-link">Exercices</a>
+      <a href="forum.html" class="nav-link">Forum</a>
+      <a href="profile.html" class="nav-link nav-profile active">Profil</a>
+    </nav>
+  </header>
+
+  <main class="student-main">
+    <section class="student-section">
+      <h2 class="section-title">Modifier mes informations</h2>
+
+      <p style="margin-bottom:1rem; font-size:0.9rem;">
+        Choisissez l'action que vous souhaitez effectuer. Pour l'instant, les modifications sont simulées.
+      </p>
+
+      <article class="profile-card">
+        <h3 class="profile-card-title">Changer le nom d'utilisateur</h3>
+        <form id="usernameForm" class="auth-form">
+          <div class="form-group">
+            <label for="newUsername">Nouveau nom d'utilisateur</label>
+            <input type="text" id="newUsername" name="newUsername" placeholder="ex : etudiant123">
+          </div>
+          <button type="submit" class="btn-primary">
+            Mettre à jour le nom d'utilisateur
+          </button>
+          <p id="usernameSuccess" class="success-message" style="display:none;">
+            Nom d'utilisateur mis à jour (simulation).
+          </p>
+        </form>
+      </article>
+
+      <article class="profile-card">
+        <h3 class="profile-card-title">Changer la photo de profil</h3>
+        <form id="avatarForm" class="auth-form">
+          <div class="form-group">
+            <label for="newAvatar">Nouvelle photo de profil</label>
+            <input type="file" id="newAvatar" name="newAvatar" accept="image/*">
+          </div>
+          <button type="submit" class="btn-primary">
+            Mettre à jour la photo de profil
+          </button>
+          <p id="avatarSuccess" class="success-message" style="display:none;">
+            Photo de profil mise à jour (simulation).
+          </p>
+        </form>
+      </article>
+
+      <article class="profile-card">
+        <h3 class="profile-card-title">Changer le mot de passe</h3>
+        <form id="passwordForm" class="auth-form">
+          <div class="form-group">
+            <label for="currentPassword">Mot de passe actuel</label>
+            <input type="password" id="currentPassword" name="currentPassword" placeholder="Mot de passe actuel">
+          </div>
+
+          <div class="form-group">
+            <label for="newPassword">Nouveau mot de passe</label>
+            <input type="password" id="newPassword" name="newPassword" placeholder="Nouveau mot de passe">
+          </div>
+
+          <div class="form-group">
+            <label for="confirmPassword">Confirmer le nouveau mot de passe</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Répéter le nouveau mot de passe">
+          </div>
+
+          <button type="submit" class="btn-primary">
+            Mettre à jour le mot de passe
+          </button>
+          <p id="passwordSuccess" class="success-message" style="display:none;">
+            Mot de passe mis à jour (simulation).
+          </p>
+        </form>
+      </article>
+    </section>
+  </main>
+
+  <script src="../assets/js/student-profile.js"></script>
+  <script src="../assets/js/auth-guard.js"></script>
+</body>
+</html>

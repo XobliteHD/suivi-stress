@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Accueil - Étudiant</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body class="student-body">
+
+    <header class="student-header">
+    <div>
+        <h1 class="student-app-title">Suivi du Stress</h1>
+        <span class="student-role">Espace étudiant</span>
+    </div>
+
+    <nav class="student-nav">
+        <a href="dashboard.html" class="nav-link active">Accueil</a>
+        <a href="stress.html" class="nav-link">Saisir mon stress</a>
+        <a href="stats.html" class="nav-link">Mes statistiques</a>
+        <a href="exercises.html" class="nav-link">Exercices</a>
+        <a href="forum.html" class="nav-link">Forum</a>
+        <a href="profile.html" class="nav-link nav-profile">Profil</a>
+    </nav>
+    </header>
+
+
+
+  <main class="student-main">
+    <section class="student-section">
+      <h2 class="section-title">Événements à venir</h2>
+
+      <div class="events-list">
+        <article class="event-card">
+          <h3 class="event-title">Atelier de gestion du stress</h3>
+          <p class="event-date">Date : 12/12/2025</p>
+          <p class="event-description">
+            Séance de 1h pour découvrir des techniques simples de relaxation et de respiration.
+          </p>
+          <button class="btn-primary">Je participe</button>
+        </article>
+
+        <article class="event-card">
+          <h3 class="event-title">Groupe de parole</h3>
+          <p class="event-date">Date : 18/12/2025</p>
+          <p class="event-description">
+            Moment d’échange entre étudiants pour partager les difficultés rencontrées pendant le semestre.
+          </p>
+          <button class="btn-primary">Je participe</button>
+        </article>
+
+        <article class="event-card">
+          <h3 class="event-title">Séance de sport douce</h3>
+          <p class="event-date">Date : 20/12/2025</p>
+          <p class="event-description">
+            Activité physique modérée pour se détendre après les cours.
+          </p>
+          <button class="btn-primary">Je participe</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/js/auth-guard.js"></script>
+</body>
+</html>

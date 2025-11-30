@@ -1,0 +1,19 @@
+.auth-body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 1rem;
+}
+
+.auth-card {
+  background-color: #ffffff;
+  border-radius: 0.8rem;
+  padding: 2rem 1.8rem;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}

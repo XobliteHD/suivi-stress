@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Utilisateurs - Administrateur</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin-body">
+
+  <header class="admin-header">
+    <div>
+      <h1 class="admin-app-title">Suivi du Stress</h1>
+      <span class="admin-role">Espace administrateur</span>
+    </div>
+
+    <nav class="admin-nav">
+      <a href="dashboard.html" class="admin-nav-link">Tableau de bord</a>
+      <a href="users.html" class="admin-nav-link active">Utilisateurs</a>
+      <a href="events.html" class="admin-nav-link">Événements</a>
+      <a href="forum.html" class="admin-nav-link">Forum</a>
+      <a href="alerts.html" class="admin-nav-link">Alertes</a>
+    </nav>
+  </header>
+
+  <main class="admin-main">
+    <section class="admin-section">
+      <h2 class="section-title">Créer un compte utilisateur</h2>
+      <p style="margin-bottom:1rem; font-size:0.9rem;">
+        L'administrateur est responsable de la création des comptes. Les étudiants et enseignants
+        se connectent ensuite avec un identifiant unique et un mot de passe fournis par l'administration.
+      </p>
+
+      <form id="userForm" class="auth-form admin-user-form">
+        <div class="form-group">
+          <label for="userRole">Rôle</label>
+          <select id="userRole" name="userRole" required>
+            <option value="">Choisissez un rôle</option>
+            <option value="student">Étudiant</option>
+            <option value="teacher">Enseignant</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="userFullName">Nom complet</label>
+          <input type="text" id="userFullName" name="userFullName" required placeholder="Nom Prénom">
+        </div>
+
+        <div class="form-group">
+          <label for="userIdentifier">Identifiant unique</label>
+          <input type="text" id="userIdentifier" name="userIdentifier" required placeholder="ex : 000000">
+        </div>
+
+        <div class="form-group">
+          <label for="userEmail">Adresse email</label>
+          <input type="email" id="userEmail" name="userEmail" placeholder="ex : etudiant@univ.tn">
+        </div>
+
+        <div class="form-group">
+          <label for="userPassword">Mot de passe initial</label>
+          <input type="password" id="userPassword" name="userPassword" required placeholder="Mot de passe provisoire">
+        </div>
+
+        <button type="submit" class="btn-primary">Créer le compte (simulation)</button>
+
+        <p id="userFormInfo" class="success-message" style="display:none;">
+          Utilisateur ajouté à la liste (simulation, non enregistré en base).
+        </p>
+      </form>
+    </section>
+
+    <section class="admin-section">
+      <h2 class="section-title">Liste des utilisateurs (simulation)</h2>
+
+      <div class="admin-users-table-wrapper">
+        <table class="admin-users-table">
+          <thead>
+            <tr>
+              <th>Rôle</th>
+              <th>Nom complet</th>
+              <th>Identifiant</th>
+              <th>Email</th>
+            </tr>
+          </thead>
+          <tbody id="usersTableBody">
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/js/admin-users.js"></script>
+  <script src="../assets/js/auth-guard.js"></script>
+</body>
+</html>

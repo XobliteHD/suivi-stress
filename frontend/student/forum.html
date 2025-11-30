@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Forum - Étudiant</title>
+
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body class="student-body">
+
+  <header class="student-header">
+    <div>
+      <h1 class="student-app-title">Suivi du Stress</h1>
+      <span class="student-role">Espace étudiant</span>
+    </div>
+
+    <nav class="student-nav">
+      <a href="dashboard.html" class="nav-link">Accueil</a>
+      <a href="stress.html" class="nav-link">Saisir mon stress</a>
+      <a href="stats.html" class="nav-link">Mes statistiques</a>
+      <a href="exercises.html" class="nav-link">Exercices</a>
+      <a href="forum.html" class="nav-link active">Forum</a>
+      <a href="profile.html" class="nav-link">Profil</a>
+    </nav>
+  </header>
+
+  <main class="student-main">
+    <section class="student-section">
+      <h2 class="section-title">Forum des étudiants</h2>
+      <p style="margin-bottom:1rem; font-size:0.9rem;">
+        Cet espace permet aux étudiants d'échanger autour du stress, des difficultés rencontrées
+        et des solutions trouvées. Pour l'instant, les messages sont gérés côté interface (simulation).
+      </p>
+
+      <form id="forumForm" class="auth-form forum-form">
+        <div class="form-group">
+          <label for="forumMessage">Nouveau message</label>
+          <textarea id="forumMessage" name="forumMessage" rows="3"
+            placeholder="Partagez une difficulté ou un conseil avec les autres étudiants..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Publier</button>
+        <p id="forumInfo" class="success-message" style="display:none;">
+          Message ajouté (simulation, non enregistré en base).
+        </p>
+      </form>
+
+      <div class="forum-list" id="forumList">
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/js/student-forum.js"></script>
+  <script src="../assets/js/auth-guard.js"></script>
+</body>
+</html>
